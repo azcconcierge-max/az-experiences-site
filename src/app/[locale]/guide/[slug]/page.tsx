@@ -22,6 +22,7 @@ const ARTICLE_EVENT: Record<string, string> = {
   "rolex-monte-carlo-masters-2027-vip": "tennis-tour",
   "rolex-paris-masters-la-defense-arena-vip": "tennis-tour",
   "celine-dion-paris-la-defense-arena-2027": "celine-dion",
+  "roland-garros-2027-billets-finales-vip": "tennis-tour",
 };
 
 export function generateStaticParams() {
