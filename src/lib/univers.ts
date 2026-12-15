@@ -198,6 +198,7 @@ const byArticle: Record<string, Visual> = {
   "grand-prix-abu-dhabi-2026": visuals.formulaOne,
   "festival-sanremo-2027-teatro-ariston": visuals.concerts,
   "roland-garros-2027-billets-finales-vip": visuals.tennis,
+  "oasis-stade-de-france-2027": visuals.festivals,
 };
 
 export const serviceVisual = (slug: string) => byService[slug] ?? visuals.palaces;
