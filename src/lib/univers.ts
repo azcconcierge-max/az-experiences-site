@@ -199,6 +199,7 @@ const byArticle: Record<string, Visual> = {
   "festival-sanremo-2027-teatro-ariston": visuals.concerts,
   "roland-garros-2027-billets-finales-vip": visuals.tennis,
   "oasis-stade-de-france-2027": visuals.festivals,
+  "nba-paris-game-2027-accor-arena": visuals.paris,
 };
 
 export const serviceVisual = (slug: string) => byService[slug] ?? visuals.palaces;
